@@ -1,132 +1,138 @@
 import { PortfolioData } from "./types";
 
 export const data: PortfolioData = {
-  name: "Alex Byte",
-  roles: ["Software Engineer", "AI Engineer", "System Architect"],
+  name: "Vishal T Shekha",
+  roles: ["Aspiring DevOps[MLOps] Engineer"],
   status: "Available for new opportunities",
-  email: "alex.byte@example.terminal",
+  email: "vishal.tshekha@gmail.com",
+  resume: "https://drive.google.com/file/d/1ZgvCIPo4Ey3Rx-bx0Wk6ORtS_FMqmvQc/view?usp=sharing",
+  bio: "Computer Science undergrad specializing in AI/ML, with hands-on experience in full-stack engineering, DevOps pipelines, and machine learning systems",
   socials: {
-    github: "github.com/alexbyte",
-    linkedin: "linkedin.com/in/alexbyte",
-    twitter: "twitter.com/alexbyte",
+    github: "https://github.com/vishalshekha",
+    linkedin: "https://linkedin.com/in/vishal-shekha/",
+    mail: "mailto:vishal.tshekha@gmail.com",
   },
   experience: [
     {
       id: "exp_1",
-      company: "CyberDyne Systems",
-      role: "Senior AI Engineer",
-      duration: "2023 - Present",
+      company: "Dautom",
+      role: "Product Delivery",
+      duration: "Jan 2025 – Aug 2025",
       achievements: [
-        "Architected scalable neural network infrastructure reducing inference latency by 40%.",
-        "Lead a team of 5 engineers in developing an autonomous edge-processing module.",
-        "Implemented secure, encrypted data pipelines for real-time model fine-tuning.",
-      ],
-    },
-    {
-      id: "exp_2",
-      company: "Nexus Tech",
-      role: "Full Stack Developer",
-      duration: "2020 - 2023",
-      achievements: [
-        "Migrated legacy monolithic application to microservices using Node.js and Docker.",
-        "Built dynamic, accessible UI components used by over 100k daily active users.",
-        "Integrated extensive CI/CD pipelines decreasing deployment times by 65%.",
+        "Developed a comprehensive talent matching platform, replacing manual Excel processes with an automated solution featuring visual dashboards and role-based access for 3 user tiers.",
+        "Architected full-stack web application using Next.js, Material-UI, Node.js, and PostgreSQL with AWS S3 integration.",
       ],
     },
   ],
   education: [
     {
       id: "edu_1",
-      degree: "M.S. Computer Science",
-      university: "Tech Institute of Grid",
-      year: "2018 - 2020",
+      degree: "B.Tech Computer Science and Engineering (AI & ML)",
+      university: "Vellore Institute of Technology, Chennai",
+      year: "2023 – 2027 (Expected)",
       achievements: [
-        "Specialization in Artificial Intelligence and Distributed Systems.",
-        "Published thesis on 'Efficient Routing in Mesh Networks'.",
-      ],
-    },
-    {
-      id: "edu_2",
-      degree: "B.S. Software Engineering",
-      university: "State University",
-      year: "2014 - 2018",
-      achievements: [
-        "Graduated Summa Cum Laude.",
-        "President of the Cybersecurity Club.",
+        "CGPA: 8.70 / 10.0",
+        "Relevant Coursework: Data Structures and Algorithms, OOP, DBMS, Computer Networks, Operating Systems.",
       ],
     },
   ],
   projects: [
     {
       id: "proj_1",
-      name: "project-alpha",
-      description: "A distributed task runner designed for large scale parallel computing tasks.",
-      techStack: ["Go", "React", "PostgreSQL", "Docker"],
-      githubUrl: "https://github.com",
+      name: "todo-app-cicd",
+      description:
+        "Containerized task management platform with a complete software development lifecycle — Spring Boot backend with 95% code coverage across 25+ JUnit tests, Docker containerization, Jenkins CI/CD pipeline, and Git version control.",
+      techStack: ["Java", "Spring Boot", "Docker", "Jenkins", "Git"],
+      githubUrl: "https://github.com/vishalshekha",
     },
     {
       id: "proj_2",
-      name: "ai-assistant",
-      description: "Contextual CLI-based AI assistant using advanced LLMs to automate local workflows.",
-      techStack: ["Python", "TypeScript", "Gemini API"],
-      githubUrl: "https://github.com",
-      liveUrl: "https://example.com",
-    },
-    {
-      id: "proj_3",
-      name: "portfolio-v3",
-      description: "Terminal-inspired developer portfolio simulating a retro OS environment.",
-      techStack: ["React", "Tailwind CSS", "Framer Motion"],
-      githubUrl: "https://github.com",
-      liveUrl: "https://example.com",
+      name: "traffic-management-system",
+      description:
+        "Intelligent computer vision–aided traffic light scheduling system that dynamically optimizes signal timings based on real-time vehicle density using YOLOv5s object detection on live camera feeds.",
+      techStack: ["Python", "YOLOv5s", "Computer Vision", "OpenCV"],
+      githubUrl: "https://github.com/vishalshekha",
     },
   ],
   certifications: [
     {
       id: "cert_1",
-      name: "AWS Certified Solutions Architect",
-      issuer: "Amazon Web Services",
-      date: "2023",
+      name: "DevOps Engineering and Agile Methodologies",
+      issuer: "IBM",
+      date: "2024",
     },
     {
       id: "cert_2",
-      name: "Certified Kubernetes Administrator",
-      issuer: "Cloud Native Computing Foundation",
-      date: "2022",
+      name: "Machine Learning and Cloud Computing",
+      issuer: "Corizo",
+      date: "2024",
     },
   ],
-  microlearning: [
-    { id: "ml_1", course: "Advanced React Patterns", platform: "Frontend Masters", date: "2023" },
-    { id: "ml_2", course: "Rust for Beginners", platform: "Udemy", date: "2023" },
-    { id: "ml_3", course: "Prompt Engineering", platform: "Coursera", date: "2024" },
-    { id: "ml_4", course: "Linux Privilege Escalation", platform: "TryHackMe", date: "2024" }
-  ],
+microlearning: [
+  {
+    id: "ml_1",
+    course: "Prompt Engineering",
+    platform: "IIT Bombay Techfest",
+    date: "2024",
+    link: "https://your-certificate-link-1.com"
+  },
+  {
+    id: "ml_2",
+    course: "Docker, Jenkins & Linux Administration",
+    platform: "IBM (30-day DevOps)",
+    date: "2024",
+    link: "https://your-certificate-link-2.com"
+  },
+  {
+    id: "ml_3",
+    course: "ML Algorithms, Preprocessing & Cloud Platforms",
+    platform: "Corizo (60-hour training)",
+    date: "2024",
+    link: "https://your-certificate-link-3.com"
+  },
+],
   skills: [
     {
       category: "Programming Languages",
       skills: [
-        { name: "TypeScript", level: 95 },
-        { name: "Python", level: 90 },
-        { name: "Go", level: 80 },
-        { name: "Rust", level: 65 },
+        { name: "Python", level: 85 },
+        { name: "JavaScript (ES6+)", level: 80 },
+        { name: "Java", level: 75 },
+        { name: "C/C++", level: 70 },
       ],
     },
     {
       category: "Frameworks & Libraries",
       skills: [
-        { name: "React / Next.js", level: 95 },
-        { name: "Node.js / Express", level: 90 },
-        { name: "Tailwind CSS", level: 95 },
-        { name: "Framer Motion", level: 85 },
+        { name: "Next.js", level: 80 },
+        { name: "Node.js", level: 75 },
+        { name: "Spring Boot", level: 70 },
+        { name: "Material-UI", level: 70 },
       ],
     },
     {
-      category: "Infrastructure & Tools",
+      category: "Databases",
       skills: [
-        { name: "Docker / Kubernetes", level: 85 },
-        { name: "AWS / GCP", level: 80 },
-        { name: "Git / CI/CD", level: 90 },
-        { name: "Linux / Bash", level: 95 },
+        { name: "PostgreSQL", level: 75 },
+        { name: "MySQL", level: 70 },
+        { name: "MongoDB", level: 65 },
+      ],
+    },
+    {
+      category: "DevOps Tools",
+      skills: [
+        { name: "Docker", level: 80 },
+        { name: "AWS", level: 70 },
+        { name: "Jenkins / CI/CD", level: 75 },
+        { name: "Git / GitHub", level: 85 },
+      ],
+    },
+    {
+      category: "AI / ML",
+      skills: [
+        { name: "Prompt Engineering", level: 80 },
+        { name: "NLP", level: 65 },
+        { name: "CNNs / YOLOv5s", level: 70 },
       ],
     },
   ],

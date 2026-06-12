@@ -36,6 +36,7 @@ export interface Microlearning {
   course: string;
   platform: string;
   date: string;
+  link?: string;
 }
 
 export interface SkillCategory {
@@ -48,6 +49,8 @@ export interface PortfolioData {
   roles: string[];
   status: string;
   email: string;
+  resume: string;
+  bio: string;
   socials: Record<string, string>;
   experience: Experience[];
   education: Education[];
