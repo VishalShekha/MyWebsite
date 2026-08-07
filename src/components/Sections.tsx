@@ -1,4 +1,17 @@
-import React from "react";
+import React, { useState } from "react";
+// Provide ImportMeta typings for Vite's env to avoid TS error: Property 'env' does not exist on type 'ImportMeta'.
+declare global {
+  interface ImportMetaEnv {
+    VITE_EMAILJS_PUBLIC_KEY?: string;
+    VITE_EMAILJS_SERVICE_ID?: string;
+    VITE_EMAILJS_TEMPLATE_ID?: string;
+    [key: string]: string | undefined;
+  }
+
+  interface ImportMeta {
+    readonly env: ImportMetaEnv;
+  }
+}
 import { motion, AnimatePresence } from "motion/react";
 import { data } from "../data";
 import { TerminalPrompt, BlinkingCursor, TerminalWindow } from "./TerminalUI";
@@ -10,6 +23,12 @@ import {
   Github,
   Send,
 } from "lucide-react";
+import emailjs from "@emailjs/browser";
+
+const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+
 
 /* ---------------- HERO SECTION ---------------- */
 export const HeroSection = () => {
@@ -347,14 +366,33 @@ export const ContactSection = () => {
   const [status, setStatus] = React.useState<"idle" | "sending" | "sent">(
     "idle",
   );
+  const [name, setName] = useState("");
+const [email, setEmail] = useState("");
+const [message, setMessage] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+
     setStatus("sending");
-    setTimeout(() => {
+
+    try {
+      await emailjs.send(
+        SERVICE_ID,
+        TEMPLATE_ID,
+        {
+          name,
+          email,
+          message,
+        },
+        PUBLIC_KEY
+      );
+
       setStatus("sent");
-      setTimeout(() => setStatus("idle"), 3000);
-    }, 1500);
+    } catch (err) {
+      console.error(err);
+    }
+
+    setTimeout(() => setStatus("idle"), 3000);
   };
 
   return (
@@ -383,6 +421,7 @@ export const ContactSection = () => {
               <input
                 required
                 type="text"
+                onChange={(e) => setName(e.target.value)}
                 className="bg-[#1a1a1a] border border-[#333] text-white px-2 py-1.5 focus:outline-none focus:border-[#00ff41] focus:ring-1 focus:ring-[#00ff41] text-xs transition-colors rounded"
               />
             </div>
@@ -391,6 +430,8 @@ export const ContactSection = () => {
               <input
                 required
                 type="email"
+                onChange={(e) => setEmail(e.target.value)}
+
                 className="bg-[#1a1a1a] border border-[#333] text-white px-2 py-1.5 focus:outline-none focus:border-[#00ff41] focus:ring-1 focus:ring-[#00ff41] text-xs transition-colors rounded"
               />
             </div>
@@ -398,6 +439,7 @@ export const ContactSection = () => {
               <label className="text-[#666] text-[10px] mb-1">MESSAGE:</label>
               <textarea
                 required
+                onChange={(e) => setMessage(e.target.value)}
                 rows={3}
                 className="bg-[#1a1a1a] border border-[#333] text-white px-2 py-1.5 focus:outline-none focus:border-[#00ff41] focus:ring-1 focus:ring-[#00ff41] text-xs transition-colors resize-none rounded"
               />

@@ -31,7 +31,7 @@ export const data: PortfolioData = {
       university: "Vellore Institute of Technology, Chennai",
       year: "2023 – 2027 (Expected)",
       achievements: [
-        "CGPA: 8.70 / 10.0",
+        "CGPA: 8.64 / 10.0",
         "Relevant Coursework: Data Structures and Algorithms, OOP, DBMS, Computer Networks, Operating Systems.",
       ],
     },
@@ -71,24 +71,31 @@ export const data: PortfolioData = {
 microlearning: [
   {
     id: "ml_1",
-    course: "Prompt Engineering",
-    platform: "IIT Bombay Techfest",
-    date: "2024",
-    link: "https://your-certificate-link-1.com"
+    course: "Docker Essentials: A Developer Introduction",
+    platform: "CO0101EN, provided by IBM",
+    date: "2025",
+    link: "https://courses.cognitiveclass.ai/certificates/2b361906f8654b879f5977878dcf3c5c"
   },
   {
     id: "ml_2",
-    course: "Docker, Jenkins & Linux Administration",
-    platform: "IBM (30-day DevOps)",
-    date: "2024",
-    link: "https://your-certificate-link-2.com"
+    course: "Introduction to Containers, Kubernetes, and OpenShift",
+    platform: "CC0201EN, provided by IBM",
+    date: "2025",
+    link: "https://courses.cognitiveclass.ai/certificates/9cc4d09c2c5640e2928f7d00adba1395"
   },
   {
     id: "ml_3",
-    course: "ML Algorithms, Preprocessing & Cloud Platforms",
-    platform: "Corizo (60-hour training)",
+    course: "AI Skills Fest 2026",
+    platform: "Issued by Microsoft",
+    date: "2026",
+    link: "https://www.credly.com/badges/f38beb08-fb7a-4022-9b22-8e2202fcd41f"
+  },
+  {
+    id: "ml_4",
+    course: "GIT",
+    platform: "simplilearn",
     date: "2024",
-    link: "https://your-certificate-link-3.com"
+    link: "https://simpli-web.app.link/e/XYeByMXlp5b"
   },
 ],
   skills: [
@@ -96,7 +103,7 @@ microlearning: [
       category: "Programming Languages",
       skills: [
         { name: "Python", level: 85 },
-        { name: "JavaScript (ES6+)", level: 80 },
+        { name: "JavaScript (ES6+)", level: 60 },
         { name: "Java", level: 75 },
         { name: "C/C++", level: 70 },
       ],
